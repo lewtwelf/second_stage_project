@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": "p1",
+      "name": "Alice",
+      "updated_at": "2026-01-26T10:00:00Z",
+      "biography": {
+        "age": 82,
+        "notes": "..."
+      }
+    },
+    {
+      "id": "p2",
+      "name": "Bob",
+      "updated_at": "2026-01-26T11:00:00Z",
+      "biography": {
+        "age": 79,
+        "notes": "..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{ 
+  "version": "1.0", 
+  "encoding": "utf-8", 
+  "EnumerationResults": { 
+    "Blobs": { 
+      "Blob": [ 
+        { "Name": "core/users/_SUCCESS" }, 
+        { "Name": "core/users/part-00000.snappy.parquet" }, 
+        { "Name": "core/users/part-00001.snappy.parquet" }, 
+        { "Name": "core/communities/_SUCCESS" }, 
+        { "Name": "core/communities/part-00000.snappy.parquet" } 
+      ] 
+    }, 
+    "NextMarker": null 
+  } 
+} 

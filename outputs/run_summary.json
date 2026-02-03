@@ -1,0 +1,12 @@
+{
+  "use_case": "Sherpa",
+  "start_time": "2026-02-03T10:59:15.337000",
+  "end_time": "2026-02-03T10:59:15.341532",
+  "status": "SUCCESS",
+  "raw_rows_ingested": 1,
+  "stg_rows_produced": 2,
+  "data_quality": {
+    "null_violations": 0,
+    "duplicate_ids": 0
+  }
+}
